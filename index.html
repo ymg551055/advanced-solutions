@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>פתרונות מתקדמים — בניית אתרים, דפי נחיתה ומערכות</title>
+<meta name="description" content="חברת פתרונות מתקדמים: בניית אתרים, דפי נחיתה ומערכות.">
+<meta name="theme-color" content="#00175d">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="favicon.ico" sizes="16x16 32x32 48x48">
+<link rel="icon" type="image/png" sizes="32x32" href="icons/favicon-32.png">
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="פתרונות מתקדמים">
+<meta property="og:title" content="פתרונות מתקדמים">
+<meta property="og:description" content="בניית אתרים, דפי נחיתה ומערכות">
+<meta property="og:type" content="website">
+<meta property="og:image" content="icons/icon-512.png">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<div class="bg" aria-hidden="true">
+  <div class="bg-gradient"></div>
+  <div class="bg-grid"></div>
+  <span class="orb orb1"></span><span class="orb orb2"></span><span class="orb orb3"></span>
+  <span class="beam beam1"></span><span class="beam beam2"></span>
+  <span class="particle p1"></span><span class="particle p2"></span><span class="particle p3"></span>
+  <span class="particle p4"></span><span class="particle p5"></span><span class="particle p6"></span>
+  <span class="particle p7"></span><span class="particle p8"></span>
+</div>
+
+<header class="hero">
+  <!-- תמונה עתידנית בחוץ: סצנת SVG מוטמעת -->
+  <div class="hero-art enter-down" aria-hidden="true">
+    <svg viewBox="0 0 800 340" preserveAspectRatio="xMidYMid slice" role="img" aria-label="">
+      <defs>
+        <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+          <stop offset="0" stop-color="#00124a"/><stop offset=".6" stop-color="#002a8f"/><stop offset="1" stop-color="#0047c7"/>
+        </linearGradient>
+        <linearGradient id="glow" x1="0" y1="0" x2="1" y2="0">
+          <stop offset="0" stop-color="#00e5ff"/><stop offset="1" stop-color="#2979ff"/>
+        </linearGradient>
+        <radialGradient id="sun" cx=".5" cy=".5" r=".5">
+          <stop offset="0" stop-color="#b3f5ff"/><stop offset=".4" stop-color="#00b0ff" stop-opacity=".8"/><stop offset="1" stop-color="#00b0ff" stop-opacity="0"/>
+        </radialGradient>
+      </defs>
+      <rect width="800" height="340" fill="url(#sky)"/>
+      <circle cx="400" cy="150" r="150" fill="url(#sun)" class="svg-pulse"/>
+      <g fill="#cfeeff">
+        <circle cx="80" cy="50" r="2"/><circle cx="180" cy="90" r="1.6"/><circle cx="300" cy="40" r="2.2"/>
+        <circle cx="520" cy="60" r="1.8"/><circle cx="640" cy="40" r="2.4"/><circle cx="720" cy="100" r="1.6"/>
+        <circle cx="430" cy="90" r="1.5"/><circle cx="120" cy="140" r="1.4"/><circle cx="690" cy="160" r="1.5"/>
+      </g>
+      <g class="svg-orbit" fill="none" stroke="url(#glow)" stroke-width="2" opacity=".8">
+        <ellipse cx="400" cy="160" rx="250" ry="62"/>
+        <ellipse cx="400" cy="160" rx="180" ry="44" opacity=".6"/>
+      </g>
+      <g fill="#001a5e" stroke="#00b0ff" stroke-width="1.4">
+        <path d="M0 340 V250 h50 v-40 h40 v130 Z"/>
+        <path d="M110 340 V200 h46 v-56 h34 v196 Z"/>
+        <path d="M610 340 V190 h44 v-46 h36 v196 Z"/>
+        <path d="M706 340 V240 h48 v-34 h46 v134 Z"/>
+        <path d="M300 340 V268 h200 v72 Z" opacity=".85"/>
+      </g>
+      <g fill="#7fe7ff" class="svg-windows">
+        <rect x="126" y="220" width="8" height="8"/><rect x="146" y="244" width="8" height="8"/>
+        <rect x="126" y="272" width="8" height="8"/><rect x="626" y="214" width="8" height="8"/>
+        <rect x="646" y="240" width="8" height="8"/><rect x="722" y="262" width="8" height="8"/>
+        <rect x="24" y="272" width="8" height="8"/><rect x="340" y="288" width="10" height="8"/>
+        <rect x="430" y="288" width="10" height="8"/>
+      </g>
+      <path d="M0 318 Q200 288 400 312 T800 306 V340 H0 Z" fill="#000d33" opacity=".9"/>
+      <path d="M0 318 Q200 288 400 312 T800 306" fill="none" stroke="url(#glow)" stroke-width="2.5"/>
+    </svg>
+    <img class="hero-logo" src="logo-dark.jpg" alt="לוגו פתרונות מתקדמים" width="1024" height="1024">
+  </div>
+
+  <h1 class="enter-right">פתרונות <span class="accent">מתקדמים</span></h1>
+  <p class="tagline enter-left">בונים לכם נוכחות דיגיטלית מהעתיד — היום.</p>
+
+  <div class="word-rotator enter-up" aria-label="השירותים שלנו">
+    <span class="rot-word">בניית אתרים</span>
+    <span class="rot-word">דפי נחיתה</span>
+    <span class="rot-word">מערכות</span>
+  </div>
+
+  <div class="cta-row enter-up delay2">
+    <a class="btn btn-mail" href="mailto:a033090308@gmail.com">✉ שלחו מייל</a>
+    <button class="btn btn-install" id="installBtn" type="button">⬇ התקינו כאפליקציה</button>
+  </div>
+  <p class="install-help" id="installHelp" hidden></p>
+</header>
+
+<div class="marquee" aria-hidden="true">
+  <div class="marquee-track">
+    <span>בניית אתרים ✦ דפי נחיתה ✦ מערכות ✦ פתרונות מתקדמים ✦&nbsp;</span>
+    <span>בניית אתרים ✦ דפי נחיתה ✦ מערכות ✦ פתרונות מתקדמים ✦&nbsp;</span>
+  </div>
+</div>
+
+<main>
+  <section class="services" aria-label="שירותים">
+    <article class="card reveal from-right">
+      <div class="card-icon">🌐</div>
+      <h2>בניית אתרים</h2>
+      <p>אתר מרשים ומהיר שמציג את העסק שלכם בצורה הטובה ביותר, בכל מסך.</p>
+    </article>
+    <article class="card reveal from-bottom">
+      <div class="card-icon">🚀</div>
+      <h2>דפי נחיתה</h2>
+      <p>דף ממוקד שמושך את העין ומביא פניות — בדיוק כמו הדף הזה.</p>
+    </article>
+    <article class="card reveal from-left">
+      <div class="card-icon">⚙️</div>
+      <h2>מערכות</h2>
+      <p>מערכות ניהול וכלים דיגיטליים שמסדרים את העבודה וחוסכים זמן.</p>
+    </article>
+  </section>
+
+  <section class="why reveal from-bottom" aria-label="למה לעבוד איתנו">
+    <h2>למה לעבוד איתנו?</h2>
+    <ul>
+      <li>✦ עיצוב עתידני שמושך לקוחות</li>
+      <li>✦ אתר מהיר ומותאם לנייד</li>
+      <li>✦ אפשר להתקין את האתר כאפליקציה במסך הבית</li>
+      <li>✦ פניות מהטופס מגיעות ישר למייל</li>
+    </ul>
+  </section>
+
+  <section class="contact reveal from-bottom" aria-label="צרו קשר">
+    <h2>צרו קשר</h2>
+    <p>מלאו את הטופס והפנייה תגיע אלינו למייל.</p>
+    <div class="form-frame">
+      <iframe title="טופס פנייה לפתרונות מתקדמים" loading="lazy"
+        src="https://docs.google.com/forms/d/e/1FAIpQLSfErS69i-E7AE6_73lHnrSG_L__wRQ-7Mof44jjIVTpg3Bk4Q/viewform?embedded=true"></iframe>
+    </div>
+    <p class="direct-mail">או ישירות למייל:
+      <a href="mailto:a033090308@gmail.com" dir="ltr">a033090308@gmail.com</a>
+    </p>
+  </section>
+</main>
+
+<footer class="footer reveal from-bottom">
+  <img class="footer-logo" src="logo-dark.jpg" alt="לוגו פתרונות מתקדמים" width="1024" height="1024" loading="lazy">
+  <p class="credit">✦ אתר זה נבנה על ידי חברת פתרונות מתקדמים ✦</p>
+  <p class="footer-mail"><a href="mailto:a033090308@gmail.com" dir="ltr">a033090308@gmail.com</a></p>
+</footer>
+
+<script src="app.js" defer></script>
+</body>
+</html>
