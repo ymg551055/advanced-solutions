@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://ymg551055.github.io/advanced-solutions/sitemap.xml
